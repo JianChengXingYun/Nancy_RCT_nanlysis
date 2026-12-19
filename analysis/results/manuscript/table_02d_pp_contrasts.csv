@@ -1,0 +1,13 @@
+Outcome,Comparison,Adjusted T2 means,Difference,95% CI,Bonferroni-adjusted P,Hedges g
+PHQ-9,Nancy vs GPT-5.4,6.10 vs 8.33,−2.23,−3.89 to −0.57,.026,0.45
+PHQ-9,Nancy vs E-book,6.10 vs 14.25,−8.15,−10.13 to −6.17,<.001,1.44
+PHQ-9,Nancy vs WLC,6.10 vs 9.58,−3.48,−4.97 to −1.99,<.001,0.7100
+GAD-7,Nancy vs GPT-5.4,5.87 vs 8.05,−2.18,−3.78 to −0.58,.023,0.47
+GAD-7,Nancy vs E-book,5.87 vs 9.94,−4.07,−5.96 to −2.18,<.001,0.88
+GAD-7,Nancy vs WLC,5.87 vs 8.43,−2.56,−3.99 to −1.13,.002,0.57
+Positive affect,Nancy vs GPT-5.4,—,−0.25,−1.41 to 0.91,>.99,—
+Positive affect,Nancy vs E-book,—,−0.57,−1.96 to 0.83,>.99,—
+Positive affect,Nancy vs WLC,—,−0.84,−1.87 to 0.18,.32,—
+Negative affect,Nancy vs GPT-5.4,—,−0.36,−1.31 to 0.59,>.99,—
+Negative affect,Nancy vs E-book,—,−0.15,−1.29 to 0.99,>.99,—
+Negative affect,Nancy vs WLC,—,−0.22,−1.07 to 0.62,>.99,—

@@ -1,0 +1,5 @@
+Outcome,Nancy,GPT-5.4,E-book,WLC,Overall test,P value
+"PHQ-9, imputed mean change",−6.16,−2.82,+1.10,−1.54,Wald χ²(3)=85.18,<.001
+"GAD-7, imputed mean change",−5.23,−2.65,−0.28,−1.57,Wald χ²(3)=35.35,<.001
+"Positive affect, adjusted T2 mean (SE)",29.02 (0.46),29.18 (0.56),29.56 (0.36),30.43 (0.30),"D1 F(3,199.8)=2.20",.090
+"Negative affect, adjusted T2 mean (SE)",28.76 (0.33),29.15 (0.32),29.04 (0.26),28.82 (0.22),"D1 F(3,233.3)=0.41",.746

@@ -1,0 +1,5 @@
+Model,Outcome,Participants,Observations,Condition × time Wald χ²,Omnibus P,Nancy vs GPT-5.4 T2 difference,95% CI,Nominal P
+"Four conditions, T0/T2",PHQ-9,500,764,χ²(3)=59.11,<.001,−2.43,−4.06 to −0.80,.0034
+"Four conditions, T0/T2",GAD-7,500,764,χ²(3)=25.90,<.001,−2.10,−3.63 to −0.57,.0073
+"Three intervention conditions, T0/T1/T2",PHQ-9,375,773,χ²(4)=64.81,<.001,−2.45,−4.01 to −0.88,.0022
+"Three intervention conditions, T0/T1/T2",GAD-7,375,773,χ²(4)=28.04,<.001,−2.17,−3.63 to −0.70,.0038

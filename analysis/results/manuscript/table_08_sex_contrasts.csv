@@ -1,0 +1,7 @@
+Outcome,Condition contrast,Female-minus-male difference,95% CI,Holm-adjusted P
+PHQ-9,Nancy vs GPT-5.4,-0.22,-3.15 to 2.71,1.000
+PHQ-9,E-book vs GPT-5.4,-5.58,-8.81 to -2.36,.004
+PHQ-9,WLC vs GPT-5.4,-2.08,-5.01 to 0.85,.523
+GAD-7,Nancy vs GPT-5.4,-0.29,-2.86 to 2.28,1.000
+GAD-7,E-book vs GPT-5.4,-5.76,-8.70 to -2.82,.001
+GAD-7,WLC vs GPT-5.4,-2.11,-4.85 to 0.63,.523

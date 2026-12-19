@@ -1,0 +1,5 @@
+Outcome,Nancy (n=126),GPT-5.4 (n=126),E-book (n=124),WLC (n=125),Total
+T1 completion,74 (58.7%),65 (51.6%),72 (58.1%),Not scheduled,211
+T2 completion,63 (50.0%),59 (46.8%),66 (53.2%),79 (63.2%),267 (53.3%)
+Paired T0/T2 symptom outcomes,63,58,66,77,264
+PP symptom sample,49,46,25,77,197

@@ -1,0 +1,9 @@
+Analysis,Contrast,Outcome,Estimate,95% CI,P,Adjustment
+Baseline slope interaction,GPT-5.4 minus Nancy,PHQ-9,−0.10,−0.38 to 0.18,.489,Nominal
+Baseline slope interaction,GPT-5.4 minus Nancy,GAD-7,−0.06,−0.32 to 0.21,.675,Nominal
+At overall mean baseline,Nancy minus GPT-5.4,PHQ-9,−1.89,−3.18 to −0.61,.004,Nominal
+At overall mean baseline,Nancy minus GPT-5.4,GAD-7,−1.32,−2.58 to −0.07,.039,Nominal
+Common-support range,Nancy minus GPT-5.4,PHQ-9,−2.01,−3.30 to −0.73,.0023,Nominal
+Common-support range,Nancy minus GPT-5.4,GAD-7,−1.41,−2.63 to −0.18,.0243,Nominal
+Disputed scores reimputed,Nancy minus GPT-5.4,PHQ-9,−2.07,−3.34 to −0.81,.003,Holm
+Disputed scores reimputed,Nancy minus GPT-5.4,GAD-7,−1.40,−2.63 to −0.17,.03,Holm

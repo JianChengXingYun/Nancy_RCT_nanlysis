@@ -1,0 +1,7 @@
+Outcome,Moderator,Omnibus interaction test,P,Holm-adjusted P
+PHQ-9,Age,"D1 F(9,426.6)=0.37",.948,1.000
+PHQ-9,Sex,"D1 F(3,326.5)=5.96",<.001,.003
+PHQ-9,Educational attainment,"D1 F(6,397.7)=0.63",.710,1.000
+GAD-7,Age,"D1 F(9,426.3)=0.47",.892,1.000
+GAD-7,Sex,"D1 F(3,311.6)=7.08",<.001,<.001
+GAD-7,Educational attainment,"D1 F(6,395.5)=0.42",.864,1.000

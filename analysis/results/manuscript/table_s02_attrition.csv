@@ -1,0 +1,10 @@
+Predictor,OR (95% CI),P value
+"Randomized condition, overall LR χ²(3)=7.05",—,.070
+GPT-5.4 vs Nancy,0.80 (0.48–1.33),.395
+E-book vs Nancy,1.08 (0.65–1.79),.769
+WLC vs Nancy,1.58 (0.94–2.64),.085
+Baseline PHQ-9 (per point),1.01 (0.96–1.06),.741
+Baseline GAD-7 (per point),0.99 (0.93–1.04),.624
+Age category (per category),0.79 (0.59–1.07),.132
+Female vs male,1.19 (0.81–1.74),.375
+Education category (per category),1.17 (0.91–1.51),.220

@@ -1,0 +1,7 @@
+Outcome,Contrast,"Scheme A, difference (95% CI)",Holm P,"Scheme B, difference (95% CI)",Holm P
+PHQ-9,Nancy vs GPT-5.4,−2.47 (−4.43 to −0.52),.026,−2.80 (−5.01 to −0.59),.014
+PHQ-9,Nancy vs E-book,−4.23 (−6.03 to −2.43),<.001,−4.31 (−6.19 to −2.42),<.001
+PHQ-9,Nancy vs WLC,−2.49 (−3.98 to −1.00),.004,−2.82 (−4.37 to −1.26),.001
+GAD-7,Nancy vs GPT-5.4,−2.37 (−4.23 to −0.52),.026,−2.88 (−4.88 to −0.88),.011
+GAD-7,Nancy vs E-book,−3.55 (−5.27 to −1.83),<.001,−3.92 (−5.48 to −2.35),<.001
+GAD-7,Nancy vs WLC,−2.70 (−4.17 to −1.22),.002,−3.18 (−4.54 to −1.82),<.001

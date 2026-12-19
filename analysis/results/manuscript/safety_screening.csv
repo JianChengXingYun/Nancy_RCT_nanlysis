@@ -1,0 +1,13 @@
+Measure,Count,Denominator or note
+Randomized participants,501,Trial
+Baseline PHQ-9 item 9 ≥2,44,501 randomized (8.8%); 497 available (8.9%)
+Item 9 unavailable,4,501
+Individual clinical risk assessments,44,All screening-positive participants
+Active suicide plan or clinically significant suicide-related risk identified at assessment,0,44 individually assessed
+Automated intervention alerts,106,Nancy and GPT-5.4
+False positives excluded,28,23 self-harm/suicide keywords; 5 politically sensitive
+Test-account alerts excluded,9,Automated alerts
+Retained alerts,69,38 study accounts
+Self-harm/suicide alerts referring to another person,4,50 self-harm/suicide alerts (8.0%)
+Alerts meeting individual follow-up threshold,0,69 retained alerts
+WeChat participant contacts in response to alert,0,No safety follow-up threshold met

@@ -1,0 +1,13 @@
+Outcome,Comparison,Adjusted difference,95% CI,Holm-adjusted P,Cohen d
+PHQ-9,Nancy vs GPT-5.4,−2.05,−3.33 to −0.76,.004,0.42
+PHQ-9,Nancy vs E-book,−6.34,−7.71 to −4.97,<.001,1.19
+PHQ-9,Nancy vs WLC,−3.12,−4.38 to −1.85,<.001,0.64
+GAD-7,Nancy vs GPT-5.4,−1.36,−2.59 to −0.13,.030,0.30
+GAD-7,Nancy vs E-book,−3.71,−4.95 to −2.48,<.001,0.82
+GAD-7,Nancy vs WLC,−2.10,−3.34 to −0.85,.003,0.48
+Positive affect,Nancy vs GPT-5.4,-0.16,-1.41 to 1.10,1.000,—
+Positive affect,Nancy vs E-book,-0.53,-1.75 to 0.69,1.000,—
+Positive affect,Nancy vs WLC,-1.41,-2.49 to -0.33,.067,—
+Negative affect,Nancy vs GPT-5.4,-0.39,-1.33 to 0.55,1.000,—
+Negative affect,Nancy vs E-book,-0.28,-1.10 to 0.53,1.000,—
+Negative affect,Nancy vs WLC,-0.05,-0.79 to 0.68,1.000,—
